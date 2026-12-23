@@ -58,6 +58,7 @@ def home():
     <body style="font-family:Arial; margin:40px">
 
         <h1>Student Task Tracker - Version 2</h1>
+        <p>Welcome! Manage your daily tasks easily.</p>
 
         <h2>Add New Task</h2>
 
